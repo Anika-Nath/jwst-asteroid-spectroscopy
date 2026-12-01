@@ -28,7 +28,7 @@ The subsequent systematic search of 368 JWST exposures, totaling 232.54 hours of
 
 Publication: [Nath, Burdanov, & de Wit (2026), Serendipitous Asteroid Spectroscopy in Archival JWST/NIRISS Slitless Observations](https://doi.org/10.3847/2515-5172/aec55f)
 
-**Master's Thesis:** [Serendipitous Spectral Characterizations of Asteroids with JWST](https://anikanath.com/wp-content/uploads/2026/09/Serendipitous_Spectral_Characterizations_of_Asteroids_with_JWST_Thesis.pdf) (MIT, 2026)
+Master's Thesis: [Serendipitous Spectral Characterizations of Asteroids with JWST](https://anikanath.com/wp-content/uploads/2026/09/Serendipitous_Spectral_Characterizations_of_Asteroids_with_JWST_Thesis.pdf) (MIT, 2026)
 
 ## Data Availability
 
