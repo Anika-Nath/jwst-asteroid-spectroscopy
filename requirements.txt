@@ -1,0 +1,7 @@
+notebook
+numpy
+astropy
+pandas
+scipy
+shapely
+# Original data and project-specific trace_score_helpers.py and f2_holdout_score.py are not included.
