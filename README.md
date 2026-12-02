@@ -38,4 +38,4 @@ This repository contains selected code, figures, and intermediate data products 
 
 See the [notebook](jwst_asteroid_spectroscopy.ipynb) for a detailed walkthrough of my research.
 
-Observational Dataset: MAST Data Collection
+Observational Dataset: [MAST Data Collection](https://doi.org/10.17909/ahee-mc70)
